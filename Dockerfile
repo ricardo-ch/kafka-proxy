@@ -1,6 +1,4 @@
-FROM alpine:3.7
-
-RUN apk add --no-cache ca-certificates
+FROM gcr.io/distroless/base-debian13
 
 ADD kafka-proxy /kafka-proxy
 
